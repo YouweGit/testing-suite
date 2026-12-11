@@ -2,9 +2,6 @@ parameters:
   # Default settings for php testing suite tasks
   composer.strict: true
 
-  # Disable Composer Validate Autoload by default because it only works with Composer 2.6 and higher and not with
-  # Composer 2.2 which might be used in pipelines because it's an LTS version.
-  composer_validate_autoload.enabled: false
   # Checks whether the same class is ever defined in multiple files. It is set to false by default, as enabling it can
   # result in false positives -- especially in the common case where polyfill packages are present in the vendor
   # directory.
@@ -142,8 +139,6 @@ grumphp:
       strict: '%composer.strict%'
 
     composer_validate_autoload:
-      metadata:
-        enabled: '%composer_validate_autoload.enabled%'
       strict_ambiguous: '%composer_validate_autoload.strict_ambiguous%'
 
     jsonlint:
