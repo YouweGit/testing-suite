@@ -13,7 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   from all packages, but vulnerabilities from dev-only packages will not block the commit.
 - [BREAKING] The Composer Validate task is now enabled. The related setting `composer_validate_autoload.enabled`
   has been removed.
-- Minimal Composer version is changed to 2.8
+- [BREAKING] Minimal Composer version is changed to 2.8
+- PDepend (used by PHP Mess Detector) configuration is now stored in YAML instead of XML. The YAML configuration
+  is added in version 3 and it gives deprecation errors that the XML configuration will be removed in version 4.
+  On new installations of the Testing Suite we assume version 3 is used.
 
 ### Removed
 - Removed `securitychecker.allow_list` from grumphp.yml files and ignored vulnerabilities will now need to be configured in `composer.json`.

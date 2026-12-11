@@ -4,6 +4,11 @@
 ### Requirements
 - Composer version >=2.8 is required. If you have Composer installed as (dev) dependency in your project, then update if necessary. Otherwise make sure your composer binary has a compatible version.
 
+### Configure PHPMD 3.x
+It is strongly advised to upgrade your PHPMD to version 3.x. After upgrading, convert your `pdepend.xml` configuration 
+file to a `pdepend.yml` using `vendor/bin/pdepend --migrate-configuration` (note: a manual migration is needed when
+your project is on Symfony 8 or higher).
+
 ### Configure Composer Validate Autoload task
 The task [Composer Validate Autoload](docs/components/composer-validate-autoload.md) is now enabled. Upon a first run it
 might be that the task fails because of class names in your project that do not match the file names. Common errors
