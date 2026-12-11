@@ -4,7 +4,17 @@
 ### Requirements
 - Composer version >=2.8 is required. If you have Composer installed as (dev) dependency in your project, then update if necessary. Otherwise make sure your composer binary has a compatible version.
 
-### Update allow list
+### Configure Composer Validate Autoload task
+The task [Composer Validate Autoload](docs/components/composer-validate-autoload.md) is now enabled. Upon a first run it
+might be that the task fails because of class names in your project that do not match the file names. Common errors
+consist of
+- a mismatch in capitalization (to be fixed by renaming either the class or the file)
+- a typo in either the class name or the file name (to be fixed by renaming either the class or the file)
+- a fixture file that should have been excluded from the classmap but currently isn't (see
+  [Composer Documentation](https://getcomposer.org/doc/04-schema.md#exclude-files-from-classmaps) for how to exclude
+  files from the classmap)
+
+### Migrate Security Checker allow list
 Old allow list configuration in `grumphp.yml`
 ```
 parameters:

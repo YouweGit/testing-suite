@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [BREAKING] The default/grumphp.yml securitychecker has been changed from Enlightn to Composer Audit.
   The securitychecker now has `no_dev` which is enabled by default. When enabled it will show vulnerability issues
   from all packages, but vulnerabilities from dev-only packages will not block the commit.
+- [BREAKING] The Composer Validate task is now enabled. The related setting `composer_validate_autoload.enabled`
+  has been removed.
 - Minimal Composer version is changed to 2.8
 
 ### Removed
